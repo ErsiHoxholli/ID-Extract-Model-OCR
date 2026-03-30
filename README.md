@@ -1,6 +1,6 @@
 # KYC ID Reader
 
-A production-ready, server-side OCR/KIE pipeline for extracting structured data from national ID cards and passports. It processes document images in memory, runs OCR, extracts fields into structured JSON with per-field confidence scores, overall confidence, warnings, and processing metrics — designed for auto-fill workflows with manual confirmation safeguards.
+A production-ready, server-side OCR/KIE pipeline for extracting structured data from national ID cards and passports. It processes document images in memory, runs OCR, extracts fields into structured JSON with per-field confidence scores, overall confidence, warnings, and processing metrics, designed for auto-fill workflows with manual confirmation safeguards.
 
 This is not a single monolithic model. It is a modular pipeline combining preprocessing, quality gating, OCR, rule-based and learnable field extraction, validation, confidence scoring, and API delivery.
 
@@ -58,7 +58,7 @@ This is not a single monolithic model. It is a modular pipeline combining prepro
 | ASGI Server       | Uvicorn 0.35.x                    |
 | Schema Validation | Pydantic 2.x                      |
 | Image Processing  | OpenCV 4.12.x                     |
-| OCR Engine        | PaddleOCR 3.2.x + PaddlePaddle   |
+| OCR Engine        | PaddleOCR 3.2.x + PaddlePaddle    |
 | Numerical         | NumPy 2.x                         |
 | Testing           | pytest 8.x                        |
 | Container         | Docker (Python 3.11-slim)         |
